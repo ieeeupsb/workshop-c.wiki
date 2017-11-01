@@ -1,0 +1,1 @@
+C is a compiled language. You need some application to write code and then you need a compiler to 
