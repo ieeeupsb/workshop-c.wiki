@@ -2,8 +2,9 @@
 
 ## Structure
 1. Why learn C?
-2. Programming in C: what do you need?
-3. Steps to create a program
+2. Programming in C
+* Steps to create a program
+* What do you need? 
 4. Hello world
 * Some syntax rules
 * How C programs are organized
