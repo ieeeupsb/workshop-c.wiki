@@ -50,8 +50,10 @@ Here is a list of [C keywords.](http://en.cppreference.com/w/c/keyword)
 
 # Standard library
 **The standard library defines constants, symbols and functions that you frequently need when writing a C program.** Perhaps, it may also offer extensions to the language. The standard library is specified in a set of files, called _header files_.
+
 Some of the standard libraries allow you to work with files, display and get information, do math calculations, etc.
 To make use of the standard libraries, you must use preprocessing directive #include. In fact, **every line of code starting with # it's a preprocessing directive.** Those are handled by the compiler during an initial preprocessing phase, just before the actual source code compilation process.
+
 In this case, **the _#include <stdio.h>_ directive tells the compiler to include the contents of a file named _stdio.h_.** This is needed because otherwise the compiler wouldn't know the meaning of _printf_, it's not implemented on our source code, so we are telling the compiler there's a file, stdio.h, that will have all the information it needs about _printf_.
 
 # C language standards
