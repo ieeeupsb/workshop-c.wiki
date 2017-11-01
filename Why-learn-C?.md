@@ -1,0 +1,5 @@
+C was developed by Dennis Ritchie between 1969 and 1973. **It's an imperative programming language**, which means it uses statements to change the programs state. **It's also a procedural programming language** because the program is built from one or more procedures (functions). 
+The C language is very flexible and it has many applications. It's a step up from assembly language, hence it is practically a human translation of machine code. Therefore, it's a very powerful language and gives programmers maximum control and efficiency, and has several applications, from apps/games development to embedded hardware programming. Another big advantage of C is portability.
+Despite its advanced and low level uses, C is not that difficult to learn, even if it's your first programming language. Moreover, the fact that several higher level languages are based on C, it's a bonus if you plan to learn more languages in the future.
+
+Source: [Wikipedia, C (programming language)](https://en.wikipedia.org/wiki/C_(programming_language))
