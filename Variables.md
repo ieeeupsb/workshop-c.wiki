@@ -47,5 +47,25 @@ Soon, you will find problems where you need to represent non-integer numbers. Fo
 Now that you the data types available and what a variable is, let's see how to use them.
 
 # Declaring/Initializing variables
+Declaring a variable consists of specifying the data type and giving the variable a name.
 
+`type variable_name;`
+
+`int a; // notice the semicolon`
+
+The stament above just tells the type and name of the variable. We haven't set any value. However, the variable already holds some value, junk! To assign a value you do, after the adobe statement, `a = 10;`.
+
+```C
+int a;
+a = 10;
+```
+
+You can also set a value at the same time you define the variable, using the `=` operator.
+
+```C
+int a = 10;
+```
+
+You can also define variables in a list form.
+``
 
