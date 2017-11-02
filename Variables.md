@@ -60,12 +60,14 @@ int a;
 a = 10;
 ```
 
-You can also set a value at the same time you define the variable, using the `=` operator.
+You can also set a value on the same statement you declare the variable, using the `=` (assignment) operator.
 
 ```C
 int a = 10;
 ```
 
-You can also define variables in a list form.
-``
+You can also declare variables in a list form.
+```C
+int a, b = 6, c, d = 3; // a,b,c and d are all int variables. Only b and d were initialized. a and c contain junk
+``` 
 
