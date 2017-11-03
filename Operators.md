@@ -58,3 +58,12 @@ However, an expression with one relational operator will either evaluate to zero
 | <=  | Less than or equal to    | 3 <= 6 evaluates to 1 |
 
 # Logical operators
+Logical operators are very important to make decisions, as you will see later. Like **Relational Operators**, the logical operators also evaluate to 0 (false) or 1 (true).
+
+| Operator  | Meaning | Example |
+|----| --------------------------------------------------------------- | --------------------- |
+| && | AND. Returns true if all operands are true.                     | `(10 > 1) && (0 == 0)` evaluates to 1 |
+| \|\| | OR. Returns true if at least one operand is true.               | `10 > 1 \|\| 0 == 1` evaluates to 1 because 10 > 1 is true. |
+| !  | NOT. True if the operand is false (0), otherwise returns false. | `!0` evaluates to 1 |
+
+There are other operators, that you can see here https://www.tutorialspoint.com/cprogramming/c_operators.htm
