@@ -44,7 +44,17 @@ These operators are used to perform basic math operations.
 * `%` : Reminder after division
 
 # Relational operators
-Relational operators check the relation between two operands. 
+Relational operators check the relation between two operands. These operators introduce the notion of **true** and **false**, known as boolean in other languages. C doesn't actually offers a data type to for true/false notion. Instead, it uses numbers. In relations, a 0 means false and any other value means true.
 
-https://www.programiz.com/c-programming/c-operators
+However, an expression with one relational operator will either evaluate to zero (false) or one (true).
 
+| Operator  | Meaning | Example |
+|-----| ------------------------ | --------------------- |
+| ==  | Equal to                 | 5=5 evaluates to 1    |
+| >   | Greater than             | 5 > 55 evaluates to 0 |
+| <   | Less than                | 0 < 1 evaluates to 1  |
+| !=  | Not equal to             | 0 != 1 evaluates to 1 |
+| >=  | Greater than or equal to | 5 >= 5 evaluates to 1 |
+| <=  | Less than or equal to    | 3 <= 6 evaluates to 1 |
+
+# Logical operators
