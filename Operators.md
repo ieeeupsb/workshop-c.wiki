@@ -32,12 +32,19 @@ int main()
 I used a sweard-word above, _binary operators_! There's not much to say about this, just be aware that unary operators expect a single operand. Binary operators expect two operands, as we saw with the assignment operator `=` and addition `+` operator. 
 
 # Arithmetic operators
-* +
+These operators are used to perform basic math operations.
+* `+`
     * Addition (binary) : sums two numbers.
     * Unary plus (unary) : It performs a conversion. If you are curious, see this thread. https://stackoverflow.com/a/3903114
-* -
+* `-`
     * Subtraction (binary) : subtracts two numbers.
     * Unary minus (Unary) : changes the signal of the operand. `int a = 10; b = -a; c = -(10+a); // a=10, b=-10, c=-20`
-* \* Multiplication
-* / Division
-* % Reminder after division
+* `*` : Multiplication
+* `/` : Division
+* `%` : Reminder after division
+
+# Relational operators
+Relational operators check the relation between two operands. 
+
+https://www.programiz.com/c-programming/c-operators
+
