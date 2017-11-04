@@ -43,6 +43,31 @@ These operators are used to perform basic math operations.
 * `/` : Division
 * `%` : Reminder after division
 
+Note: **The result of an arithmetic expression depends on the operands data types.** For example, if you add two integer numbers, the result is an integer number. If you sum two operands of mixed data types, like a integer and a double, the compiler will cast the operands till they all have the same data type. On this case, it doesn't make sense to convert the double operand to integer, that would lead to lost of the decimal part. Instead, it will convert the integer to double and then add the operands.
+```C
+#include "stdio.h"
+
+int main()
+{
+    float a = 5/2;
+    float b = 5.0/2;
+    float c = (float) 5/2;
+    int d = 5.0/2;
+    
+    printf("%f\n%f\n%f\n%d", a, b, c, d);
+    // OUTPUT
+    //2.000000
+    //2.500000
+    //2.500000 using a typecast
+    //2
+}
+```
+As you see, on the first line we divided two integer numbers and the result is a integer, despite the fact the variable `a` is `float`. For that reason, the result is 2.0 instead of 2.5. 
+
+For the variable `b` we set one of the operands as double (writing 5.0 is interpreted as double data type). The other operand is a integer, but the compiler is smart enough and will convert it to double before the operation. Of course, you could also use `5/2.0`.
+
+Another way to achieve the correct result is to use type casts, at least on one operand. On the example, `(float) 5`, the integer 5 is converted to float, which forces the second operand of the division to be converted to float as well.
+
 # Relational operators
 Relational operators check the relation between two operands. These operators introduce the notion of **true** and **false**, known as boolean in other languages. C doesn't actually offers a data type to for true/false notion. Instead, it uses numbers. In relations, a 0 means false and any other value means true.
 
