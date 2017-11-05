@@ -37,3 +37,37 @@ int main()
 
 On the last loop, `i` is 10, the test statement is true and the `printf` is executed. After the update statement `i` becomes 11. Next, the test expression evaluates to false, because 11 is NOT less/equal than 10. Therefore, the `for` loop ends. 
 
+# while
+A while loop is a mechanism for repeating a set of statements as long as a specified logical expression evaluates to true. The while loop syntax in general is:
+```C
+while(test expression)
+{
+   // do something
+}
+```
+* The test expression is evaluated at the beginning of every loop cycle. If it evaluates true (1), the statements of the `while` body are executed. Otherwise, the loop ends.
+
+Note: There's no update expression like in `for` loop. So, depending on your test expression, don't forget to update variables inside the `while` body. Otherwise, you will end up with a infinite loop.
+
+### Example
+```C
+#include "stdio.h"
+
+int main()
+{
+    unsigned int num, i_num = 0;
+    printf("Insert a number ? ");
+    scanf("%u", &num);
+
+    while(num > 0)
+    {
+        i_num = i_num*10 + num%10;
+        num /= 10;
+    }
+
+    printf("i_num = %u", i_num);
+}
+//OUTPUT
+//Insert a number ? 123456
+//i_num = 654321
+```
