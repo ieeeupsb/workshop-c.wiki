@@ -33,6 +33,7 @@ int main()
 4. 
     * This is the second loop. The text expression is evaluated again. 2 is less/equal than 10, so the `for` body statements are executed.
     * The update statement is executed once more and `i` value becomes 3.
+
 ...
 
 On the last loop, `i` is 10, the test statement is true and the `printf` is executed. After the update statement `i` becomes 11. Next, the test expression evaluates to false, because 11 is NOT less/equal than 10. Therefore, the `for` loop ends. 
@@ -116,6 +117,7 @@ Total: 10
 # continue
 Sometimes you don’t want to end a loop, but you want to skip the current iteration and continue with the next. That's possible with the `continue` statement. This can be used on three types of loops, `for`, `while` and `do ... while`.
 
+### Example
 Remember the example for the `for` loop where the program displayed numbers from 1 to 10? Imagina that this time you want to display only the odd numbers. A possible solution is to use the `continue` statement (though, not the best solution).
 ```C
 #include "stdio.h"
