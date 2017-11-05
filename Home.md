@@ -1,19 +1,20 @@
 # Welcome to the IEEE UP SB C Workshop for begginers
 
 ## Structure
-1. [Why learn C?](/Why-learn-C?)
+1. [Why learn C?](https://github.com/ieeeupsb/workshop-c/wiki/Why-learn-C%3F)
 2. Programming in C
-   * [The stages to develop a program in C](/Programming-in-C#the-stages-to-develop-a-program-in-c)
-   * What do you need? 
-4. Hello world
-   * Some syntax rules
-   * How C programs are organized
-   * Standard library
-   * C language standards
-5. Variables
-   * Computer memory organization
-   * What is a variable?
-   * Primitive Data types
+   * [The stages to develop a program in C](https://github.com/ieeeupsb/workshop-c/wiki/Programming-in-C#the-stages-to-develop-a-program-in-c)
+   * [What do you need?](https://github.com/ieeeupsb/workshop-c/wiki/Programming-in-C#what-do-you-need-to-develop-a-program-in-c) 
+4. [Hello world](https://github.com/ieeeupsb/workshop-c/wiki/Hello-World)
+   * [Syntax and C program structure](https://github.com/ieeeupsb/workshop-c/wiki/Hello-World#syntax)
+   * [Standard library](https://github.com/ieeeupsb/workshop-c/wiki/Hello-World#standard-library)
+   * [C language standards](https://github.com/ieeeupsb/workshop-c/wiki/Hello-World#c-language-standards)
+5. [Variables and Constants](https://github.com/ieeeupsb/workshop-c/wiki/Variables)
+   * [Computer memory organization](https://github.com/ieeeupsb/workshop-c/wiki/Variables#computer-memory-organization)
+   * [What is a variable?](https://github.com/ieeeupsb/workshop-c/wiki/Variables#what-is-a-variable)
+   * [Primitive Data types](https://github.com/ieeeupsb/workshop-c/wiki/Variables#primitive-data-types)
+   * [Declaring and Initializing variables](https://github.com/ieeeupsb/workshop-c/wiki/Variables#declaringinitializing-variables)
+   * **Constants and literals!!**
 6. Operators
    * Arithmetic operators
    * Logic operators
