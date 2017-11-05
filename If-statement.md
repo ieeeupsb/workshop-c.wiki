@@ -69,7 +69,7 @@ int main()
 ```
 First, notice that **I omitted the curly brackets**. If you pretend to run a single statement, this is valid.
 
-Secondly,**`3 < 4` and `0 == 0` expressions evaluate to true (non-zero value)**. However, **the output of the program is just `Second if`**. As I said, the `if` statements are evaluated until one is evaluated to true. Even if there are more `if` stataments, they are ignored.
+Secondly,**`3 < 4` and `0 == 0` expressions evaluate to true (non-zero value)**. However, **the output of the program is just `Second if`**. As I said, the `if` statements are evaluated until one is evaluated to true. Even if there are more `if` statements, they are ignored.
 
 # if ... else
 There's another variant of the if statement.
@@ -100,4 +100,30 @@ else if (expression3)
 { ... }
 else 
 { ... }
+```
+
+# Exercises
+1. Write a program that reads a number and tells if it's odd or even.
+```
+Insert a number? 50
+50 is even.
+```
+2. Write a program that asks the weight (Kg) and height (m) of a individual. Then calculate the Body Mass Index (BMI) and print the category according with the table below.
+
+**IBM = weight (kg) / heigth^2 (m)**
+
+| Category | BMI (kg/m^2) |
+| -------- | --- |
+| Severely underweight | [0,16) |
+| Underweight | [16,18.5) |
+| Normal | [18.5,25) |
+| Overweight | [25,30) |
+| Moderately obese | [30,35) | 
+| Severely obese | >= 35 |
+
+```
+Weigth? 
+Heigth? 
+
+Severely obese
 ```
