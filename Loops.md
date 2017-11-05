@@ -80,12 +80,12 @@ The above code asks the user for a number and will output the same number but in
 
 # do ... while
 The `do ... while` loop is similar to `while`. The difference is that `do ... while` loops always run at least once. First, the statements inside `do` body are executed, and then test expression inside `while` is evaluated before the next loop. In a pure `while` loop, the test statement is evaluated first, therefore the statements inside `while` might never run.
-```
+```C
 do 
 {
    // statements
 } while (test_expression); // notice the semicolon
-
+```
 ### Example
 ```C
 #include "stdio.h"
@@ -141,7 +141,7 @@ A better solution would be `if(i % 2 != 0) printf("%d ", i);`
 # break
 You can also use the break statement inside loops. This instruction stops the loop immediatly. 
 
-**Note: ** `break` and `continue` statements only affect the loop they belong to.
+**Note:** `break` and `continue` statements only affect the loop they belong to.
 
 ### Example
 ```C
