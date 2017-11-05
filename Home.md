@@ -1,9 +1,9 @@
 # Welcome to the IEEE UP SB C Workshop for begginers
 
 ## Structure
-1. Why learn C?
+1. [Why learn C?](/Why-learn-C?)
 2. Programming in C
-   * Steps to create a program
+   * [The stages to develop a program in C](/Programming-in-C#the-stages-to-develop-a-program-in-c)
    * What do you need? 
 4. Hello world
    * Some syntax rules
