@@ -92,3 +92,24 @@ Logical operators are very important to make decisions, as you will see later. L
 | !  | NOT. True if the operand is false (0), otherwise returns false. | `!0` evaluates to 1 |
 
 There are other operators, that you can see here https://www.tutorialspoint.com/cprogramming/c_operators.htm
+
+# Exercises
+1. Write a program that asks for the radius of a circumference and calculates the area and perimeter.
+```
+Radius? 2
+
+Area = ...
+Perimeter = ...
+```
+2. Write a program that converts a temperature in Celsius to Fahrenheit.
+```
+Temperature (Celsius) ? 
+
+Temperatura in Fahrenheit is ...
+```
+3. Write a program that reads an amount of time, in seconds, and displays the equivelent in days, hours, minutes and seconds.
+```
+How many seconds? x
+
+x days, y hours, x minutes and z seconds
+```
