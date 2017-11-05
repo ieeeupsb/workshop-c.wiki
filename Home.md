@@ -20,8 +20,14 @@
    * **Increment/Decrement operators**
    * [Relational operators](https://github.com/ieeeupsb/workshop-c/wiki/Operators#relational-operators)
    * [Logic operators](https://github.com/ieeeupsb/workshop-c/wiki/Operators#logical-operators)
-7. Making decisions. Control Flow
-8. Loops
+7. Control flow
+   * [if statement](https://github.com/ieeeupsb/workshop-c/wiki/If-statement)
+   * [switch statement](https://github.com/ieeeupsb/workshop-c/wiki/Switch-statement)
+   * **Ternary operator**
+   * [Loops](https://github.com/ieeeupsb/workshop-c/wiki/Loops)
+      * [for](https://github.com/ieeeupsb/workshop-c/wiki/Loops#for)
+      * [while](https://github.com/ieeeupsb/workshop-c/wiki/Loops#while)
+      * [do ... while](https://github.com/ieeeupsb/workshop-c/wiki/Loops#do--while)
 9. Arrays
 10. Strings
 11. Functions
