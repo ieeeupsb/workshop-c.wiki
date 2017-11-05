@@ -66,4 +66,8 @@ int main()
             printf("Unknown operator!\n");
     }
 }
+/*OUTPUT
+Operation ? (+,-,*,/) *
+Multiplicaiton
+*/
 ```
