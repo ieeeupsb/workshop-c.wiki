@@ -12,6 +12,17 @@ If the `expression` is evaluated to 0 (false), the statements inside curly brack
 # if ... else if
 The `if` statement can be extended to `if ... else if ...`. This let's you test several conditions. Once an `if` statement evaluates to true, the following ones are ignored. Only one block of statements can run. 
 ```C
+if (expression1)
+{ ... } 
+else if (expression2)
+{ ... }
+else if (expression3)
+{ ... }
+```
+
+### Example
+A simple example that outputs the larger number introduced by the user.
+```C
 #include "stdio.h"
 
 int main()
@@ -38,6 +49,7 @@ Insert three values: 1 5 2
 Max = b
 */
 ```
+### Example
 Let's see another example:
 ```C
 #include "stdio.h"
@@ -57,7 +69,7 @@ int main()
 ```
 First, notice that **I omitted the curly brackets**. If you pretend to run a single statement, this is valid.
 
-Secondly,** `3 < 4` and `0 == 0` expressions evaluate to true (non-zero value)**. However, **the output of the program is just `Second if`**. As I said, the `if` statements are evaluated until one is evaluated to true. Even if there are more `if` stataments, they are ignored.
+Secondly,**`3 < 4` and `0 == 0` expressions evaluate to true (non-zero value)**. However, **the output of the program is just `Second if`**. As I said, the `if` statements are evaluated until one is evaluated to true. Even if there are more `if` stataments, they are ignored.
 
 # if ... else
 There's another variant of the if statement.
@@ -76,3 +88,16 @@ If `expression` happens to be true, the body inside `if` statement is executed a
 Otherwise, if the expression is false, the body inside `if` is ignored, and the body of the `else` statement is executed.
 
 So, whatever the `expression` is, there's a guarantee that some code will run, either the `if` body or the `else` body. That's not true for `if ... else if`. If all the expressions are false, no code is executed.
+
+# if ... else if ... else
+Finally, you can mix `else if` and `else` statements. Just be aware that the `else` statement it's always the last one.
+```C
+if (expression1)
+{ ... } 
+else if (expression2)
+{ ... }
+else if (expression3)
+{ ... }
+else 
+{ ... }
+```
