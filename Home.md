@@ -15,10 +15,11 @@
    * [Primitive Data types](https://github.com/ieeeupsb/workshop-c/wiki/Variables#primitive-data-types)
    * [Declaring and Initializing variables](https://github.com/ieeeupsb/workshop-c/wiki/Variables#declaringinitializing-variables)
    * **Constants and literals!!**
-6. Operators
-   * Arithmetic operators
-   * Logic operators
-   * Casting
+6. [Operators](https://github.com/ieeeupsb/workshop-c/wiki/Operators)
+   * [Arithmetic operators](https://github.com/ieeeupsb/workshop-c/wiki/Operators#arithmetic-operators)
+   * **Increment/Decrement operators**
+   * [Relational operators](https://github.com/ieeeupsb/workshop-c/wiki/Operators#relational-operators)
+   * [Logic operators](https://github.com/ieeeupsb/workshop-c/wiki/Operators#logical-operators)
 7. Making decisions. Control Flow
 8. Loops
 9. Arrays
