@@ -10,9 +10,8 @@ Considering the stages above, you need some software to create C programs. There
 
 There are two possible ways:
 * **Compiler + Text Editor**: For simple C programs, this is my choice. I type the code in a code editor (there are several powerful code editors) and then I manually compile my source code using a compiler. The main advantages of code editors are that they are simple, fast and lightweight and in general support more than one language.
-* IDE (Integrated Development Environment): An IDE it's software that helps you write code, offering code completion, code suggestions, and other neat stuff (note that some code editors, with additional extensions/plugins, also offer those neat perks). It usually has a built-in compiler, so running or debugging your program requires one click. An IDE might be useful when developing large projects.
+* **IDE (Integrated Development Environment)**: An IDE it's software that helps you write code, offering code completion, code suggestions, and other neat stuff (note that some code editors, with additional extensions/plugins, also offer those neat perks). It usually has a built-in compiler, so running or debugging your program requires one click. An IDE might be useful when developing large projects.
 
-Here are some suggestions: (for the workshop I will use Visual Studio Code and gcc compiler)
 ## Code editors
 * Visual Studio Code
 * Atom
