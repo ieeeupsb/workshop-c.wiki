@@ -31,6 +31,7 @@
       * [for](https://github.com/ieeeupsb/workshop-c/wiki/Loops#for)
       * [while](https://github.com/ieeeupsb/workshop-c/wiki/Loops#while)
       * [do ... while](https://github.com/ieeeupsb/workshop-c/wiki/Loops#do--while)
+8. [Functions](https://github.com/ieeeupsb/workshop-c/wiki/Functions)
 9. Arrays
 10. Strings
 11. Functions
