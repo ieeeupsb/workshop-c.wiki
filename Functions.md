@@ -114,3 +114,4 @@ It's pretty simple. You just type the function name followed by `()`. Inside the
 * **Parameters** are the variables on the function definition
 * **Arguments** are the actual value/variable passed to the function
 
+# Memory
