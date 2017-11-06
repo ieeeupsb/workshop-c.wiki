@@ -4,21 +4,21 @@ On a C program, that is done with functions. So far you have only written one fu
 
 Another purpose of functions is to be able to reuse code. That's exactly what the Standard Library is about. Input and output operations, math operations, etc are such common tasks across different C programs, that it makes sense to have a global library that defines functions for those tasks. That saves a lot of time and allows cross-platform (⚠️ the definition for _printf_ is different on Windows and Linux).
 
-# Syntax
+# Syntax for a function definition
+```
 return_type function_name(parameters_list)
 {
        // statements
        return ;
 }
+```
 
-### Example
+# Example
 ```C
 #include <stdio.h>
 
-int add_numbers(int a, int b)
-{
-    return a+b;
-}
+int add_numbers(int a, int b); // function prototype. This DECLARES the function
+
 int main()
 {
     int a, b, sum;
@@ -29,16 +29,48 @@ int main()
     scanf("%d", &b);
 
     sum = add_numbers(a,b);
+
     printf("%d + %d = %d", a,b, sum);
 
-/*
-OUTPUT
-Insert the first operand ? 5
-Insert the second operand ? -2
-5 + -2 = 3
-*/
+    // Alternative -> printf("%d + %d = %d", a,b, add_numbers(a,b));
+}
+
+
+int add_numbers(int a, int b) // function definition. This DEFINES the function
+{
+    return a+b;
+}
+```
+Let's analyze the code.
+
+## Function prototype
+After the `#include` statement, we declare a function called `add_numbers` that returns a integer value, and has two parameters, `a` and `b`, both type `int`. This is the function prototype. Notice we don't have a function body. A function prototype, or in other words, declaring a function is just letting the compiler know that some function called `add_numbers` exists, and has some specifications (it has two `int` parameters and returns an `int` value) but it's defined later on.
+
+This is needed because I am using the `add_numbers` function on the `main` function, before declaring it. If I omitted the prototype the compiler wouldn't know the meaning of `add_numbers`.
+
+However, it would be possible to re-organize the code. We could define the `add_numbers` function before defining the `main` function. 
+```C
+#include <stdio.h>
+
+int add_numbers(int a, int b) // function definition. This DEFINES the function. No prototype is needed on this case, it's implicit on the function definition
+{
+    return a+b;
+}
+
+int main()
+{
+    /*
+        ...
+    */
+
+    printf("%d + %d = %d", a,b, add_numbers(a,b));
 }
 ```
 
+* **Declaring** a functions tells the compiler about the existence of a function that has some name, has some parameters and returns a certain data type.
+* **Defining** a function is writing the function body, i.e. what statements the function will execute and what value it will return. Implicitly this is also declaring the function.
 
+
+
+Between the curly brackets we define the function, i.e. what the function actually does. This is a very simple function with a single statement, the `return`, followed by an expression, in this case the arithmetic expression `a+b`. This is valid. The return statement is expecting some value, that matches the data type specified on the function declaration. Whatever statement/expression is after the return, as long it evaluates to a number this syntax is valid. 
 
