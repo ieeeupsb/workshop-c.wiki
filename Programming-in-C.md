@@ -39,4 +39,18 @@ Note: Most of Linux distros have a C compiler
 6. Now you need to configure environment variables. This is optional, but it makes easier to compile programs. You can specify the compiler directory everytime you compile code, which by default is `C:\MinGW\bin\gcc.exe`. However, after this process, you can run the compiler by simply typing `gcc` on the console. To edit Windows environment variables, go to **System** > **Advanced System Settings** > **Environment Variables**. A new window will pop up. On the first box, user variables, double-click on **Path** variable. Next, add a new entry with MinGW installation directory including the bin folder. If you used the default location, the path is **C:\MinGW\bin**. Close all the windows clicking **OK**.
 ![](https://i.imgur.com/d6V6mln.png)
 7. Let's test if the configuration was successful. Open the command prompt and type `gcc --version`. You should get an output like below. 
+![](https://i.imgur.com/2sC5KYq.png)
 
+# Setup GCC on Linux
+Most linux distros have the GCC installed and ready to be used. A simple way to verify this is to open the terminal and type `gcc --version`. If you get some output then you are ready to develop C programs.
+
+To install GCC, that depends on your distro. Below you find the instruction for Fedora and Ubuntu. If you have another distro, Google is your friend 😄 
+## Ubuntu
+```
+sudo apt-get update
+sudo apt-get install gcc
+```
+## Fedora
+`sudo yum install gcc`
+
+# 
