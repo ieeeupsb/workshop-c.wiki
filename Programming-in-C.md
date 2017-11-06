@@ -19,13 +19,9 @@ Here are some suggestions: (for the workshop I will use Visual Studio Code and g
 * Sublime Text
 * Notepad++
 ## Compilers
-### Windows
-* [MinGW (gcc)](http://www.mingw.org/)
-### Mac OS
-### Linux
-Note: Most of Linux distros have a C compiler
-* GCC
-* C-Lang
+Probably the best well-known C compilers are GCC and CLang, however, there are much more.
+
+Below you can find instructions to install GCC on Windows and some Linux distros. MacOS seems to have CLang installed.
 
 # Setup MinGW for Windows
 1. Download the installer [here](https://sourceforge.net/projects/mingw/?source=typ_redirect)
@@ -53,4 +49,5 @@ sudo apt-get install gcc
 ## Fedora
 `sudo yum install gcc`
 
-# 
+# MacOS
+MacOS seems to have CLang installed by default. To verify, open the terminal and type `clang --version`. If the command is not recognized, follow these [instructions](http://omaimac.blogspot.pt/2013/09/how-to-install-clang-for-mac-os-x.html).
