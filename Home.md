@@ -15,6 +15,9 @@
    * [Primitive Data types](https://github.com/ieeeupsb/workshop-c/wiki/Variables#primitive-data-types)
    * [Declaring and Initializing variables](https://github.com/ieeeupsb/workshop-c/wiki/Variables#declaringinitializing-variables)
    * **Constants and literals!!**
+6. Input/Output
+   * [Print](https://github.com/ieeeupsb/workshop-c/wiki/Input---Output#printf)
+   * [Scanf](https://github.com/ieeeupsb/workshop-c/wiki/Input---Output#scanf)
 6. [Operators](https://github.com/ieeeupsb/workshop-c/wiki/Operators)
    * [Arithmetic operators](https://github.com/ieeeupsb/workshop-c/wiki/Operators#arithmetic-operators)
    * **Increment/Decrement operators**
