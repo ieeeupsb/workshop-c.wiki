@@ -1,0 +1,5 @@
+When you have a big problem to solve, you should break it into smaller ones. If the problem is small enough it will be easier to solve and you can be sure that it works (also because it's simpler to test).
+
+On a C program, that is done with functions. So far you have only written one function, main(), but you also used functions defined on the **Standard Library** such _printf()_ and _scanf()_. Functions are fundamental in a C program, it's the basis of any C program. 
+
+Another purpose of functions is to be able to reuse code. That's exactly what the Standard Library is about. Input and output operations, math operations, etc are such common tasks across different C programs, that it makes sense to have a global library that defines functions for those tasks. That saves a lot of time and allows cross-platform code. 
