@@ -71,7 +71,11 @@ int main()
 * **Defining** a function is writing the function body, i.e. what statements the function will execute and what value it will return. Implicitly this is also declaring the function.
 
 ## Function definition
-The function definition syntax consists of the function prototype followed by the function body, inside curly brackets. The function body is just a set of statements that is needed for the function purpose. On the function definition you must also specify what the function returns, whatever path the code takes. For example, if the function uses `if` statements the code must take different paths. Whatever path it takes you need to guarantee there's a return statement. If that doesn't happen the compiler won't compile your code.
+The function definition syntax consists of the function prototype followed by the function body, inside curly brackets. 
+
+The function body is just a set of statements that is needed for the function purpose. 
+
+On the function definition you must also specify what the function returns, whatever path the code takes. For example, if the function uses `if` statements the code must take different paths. Whatever path it takes you need to guarantee there's a return statement. If that doesn't happen the compiler won't compile your code.
 ```C
 ...
 if(a > 0)
@@ -81,6 +85,21 @@ else
 ...
 ```
 
+### void
+There's a particular kind of functions that actually don't return a value. They are `void` type functions. For these functions the return statement is optional.
+```C
+void printError()
+{
+    printf("Something went wrong!");
+    return;
+}
+```
+```C
+void printError()
+{
+    printf("Something went wrong!");
+}
+```
 ## Function call
 The general syntax to call a function is
 ```
