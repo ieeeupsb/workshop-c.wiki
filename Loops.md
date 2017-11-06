@@ -190,6 +190,7 @@ Insert a number ? 20
 ```
 Number ? 25830
 Factors : 2 3 3 5 7 41
+```
 3. Write a program that calculates the average grade of students in a class. The program must ask the number of students and then request each grade.
 ```
 Number of students ? 5
