@@ -75,7 +75,7 @@ The function definition syntax consists of the function prototype followed by th
 
 The function body is just a set of statements that is needed for the function purpose. 
 
-On the function definition you must also specify what the function returns, whatever path the code takes. For example, if the function uses `if` statements the code must take different paths. Whatever path it takes you need to guarantee there's a return statement. If that doesn't happen the compiler won't compile your code.
+On the function definition you must also specify what the function returns, whatever path the code takes. For example, if the function uses `if` statements the code might take different paths. Whatever path it takes you need to guarantee there's a return statement. If that doesn't happen the compiler won't compile your code.
 ```C
 ...
 if(a > 0)
