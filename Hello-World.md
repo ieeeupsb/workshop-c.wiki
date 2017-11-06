@@ -45,9 +45,6 @@ Because keywords have a special meaning for the language, you can't redefine the
 
 Here is a list of [C keywords.](http://en.cppreference.com/w/c/keyword)
 
-## Outputting information
-// todo... talk about printf... useful for the exercices
-
 # Standard library
 **The standard library defines constants, symbols and functions that you frequently need when writing a C program.** Perhaps, it may also offer extensions to the language. The standard library is specified in a set of files, called _header files_.
 
