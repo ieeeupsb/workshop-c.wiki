@@ -141,4 +141,81 @@ int main()
 }
 ```
 Moreover, array size is constant through the program lifetime. You would need to use dynamic memory to resize the array.
+# Array in memory
+When you declare an array, a contiguous block of memory is reserved for the array elements. If the array elements are `int`, each element has 4 bytes. Then, if the array size is 10, 40 bytes are reserved for the array elements. Because elements are contiguous on memory you can access every element if you know the memory address of the first element.
+```
+int a[10];
+```
+If the first element (a[0]) address is 0, the second element (a[1]) is located at adress 4. This is how indexs let's you access the array elements. The address of the N element is calculated `&a[0] + (N * 4)`.
+
 # Access elements
+The elements on an array are indexed. The first element has index 0, the second has index 1, ... the last element has index n-1, where n is the array size. To access some element on the array, you type the array name followed by rectangular brackets with a index inside.
+```
+int a[10];
+int fifthElement = a[4];
+```
+# Initialize the array
+When you declare a variable it will contain "junk". The same applies for an array. Unless you initialize the array elements they will hold a value without meaning for your program. 
+
+You can declare and initialize an array on the same statement:
+```C
+int a[5] = {1,2,3,4,5};
+int b[10] = {1,2}; // the first element is 1, the second is two, the other elements are zero
+int c[] = {1,2,3}; // the array size is determined by the amount of elements between curly brackets
+```
+You can also initialize individual elements of the array, with user input for example. You just type the array name, index and assign a value that matches the data type.
+```C
+int a[5];
+printf("Number ? ");
+scanf("%d", &a[2]);
+```
+# Passing an array to a function
+There are some key notes about declaring a function that gets an array on the parameter list. This is how you do it:
+```C
+void showElements(int a[])
+{
+   // ...
+}
+```
+And to pass an array to the function:
+```
+int bananas[] = {1,666,2,551,2522};
+showElements(bananas);
+```
+It's as simple as passing any other variable to a function. However, there's a problem. In function `showElements` you don't have a way to acknowledge the array size. There's an operator, sizeof, that returns the amount of bytes used by a variable. If each integer uses 4 bytes, you could easily calculate the number of elements.
+```C
+#include <stdio.h>
+
+void showElements(int a[])
+{
+    printf("Size of argument a[] = %d\n", sizeof(a));
+
+    int numberElements = sizeof(a)/sizeof(int);
+}
+int main()
+{
+    int a[5] = {666,22,5,89,7};
+    printf("Size of a[5] = %d\n", sizeof(a));
+    showElements(a);
+}
+/*OUTPUT
+Size of a[5] = 20
+Size of argument a[] = 4
+*/
+```
+The size of the array on the function `showElements` is 4 bytes, and not 20 bytes as expected (5 elements * 4 bytes). This is because the function actually gets the address of the first element in the array (pointers 🙈), not the actual array. For that reason, using sizeof operator doesn't solve the problem. The only way is passing an additional parameter with the number of elements.
+```C
+#include <stdio.h>
+
+void showElements(int a[], unsigned int n)
+{
+    for(int i = 0; i < n; i++)
+        printf("a[%d]:%d\n", i, a[i]);
+}
+int main()
+{
+    int a[5] = {666,22,5,89,7};
+    showElements(a, 5);
+}
+```
+
