@@ -30,4 +30,99 @@ int main()
 }
 ```
 
-Now imagine that some grade needs to be updated, or the program is able to show the grade from a specific student. With the example above you are not storing the grades. Every time a grade is entered the previous grade is lost. This is an example where you need to store a collection of data and an array is used for that. 
+Now imagine that the teacher will review the exams. Every time an exam is reviewed the grade on the program needs to be updated and the average, minimum and maximum needs to be determined. If you used the code above you would need to ask for all grades again. Every time a grade is entered the previous grade is lost. This is an example where you need to store a collection of data and an array is used for that. 
+```C
+#include <stdio.h>
+
+float avg(float grades[], unsigned int n);
+float max(float grades[], unsigned int n);
+float min(float grades[], unsigned int n);
+
+int main()
+{
+    const unsigned int n_students = 5; // assuming the class has 5 students, just to simplify
+    float grades[5];
+    
+
+    for(unsigned int i = 0; i < n_students; i++)
+    {
+        float aux;
+        printf("Student %d grade ? ", i+1);
+        scanf("%f", &aux);
+        grades[i] = aux;
+
+    }
+
+    // calculate average, maximum and minimum
+    printf("Average : %f\n", avg(grades, n_students));
+    printf("Max : %f\n", max(grades, n_students));
+    printf("Min : %f\n", min(grades, n_students));
+
+    // loop to update grades
+    while(1)
+    {
+        unsigned int studentID;
+        char c;
+        float studentGrade;
+
+        printf("Update grade <Y/N> ? ");
+        scanf(" %c", &c); // why " %c" and not "%c" ?
+
+        if(c == 'n' || c == 'N') break;
+
+        // asks the student id
+        printf("Student number ? ");
+        scanf("%u", &studentID);
+
+        printf("New grade ? ");
+        scanf("%f", &studentGrade);
+
+        // updates grade on array
+        grades[studentID-1] = studentGrade; // students id start at 1
+
+        // shows new average, maximum and minimum
+        printf("Average : %f\n", avg(grades, n_students));
+        printf("Max : %f\n", max(grades, n_students));
+        printf("Min : %f\n", min(grades, n_students));
+    }
+    
+}
+
+float avg(float grades[], unsigned int n)
+{
+    float sum = 0;
+    
+    for(unsigned int i = 0; i < n; i++)
+    {
+        sum += grades[i];
+    }
+
+    return sum/n;
+}
+
+float max(float grades[], unsigned int n)
+{
+    float max = 0;
+    
+    for(unsigned int i = 0; i < n; i++)
+    {
+        if(grades[i] > max)
+            max = grades[i];
+    }
+
+    return max;
+}
+
+float min(float grades[], unsigned int n)
+{
+    float min = 20;
+    
+    for(unsigned int i = 0; i < n; i++)
+    {
+        if(grades[i] < min)
+            min = grades[i];
+    }
+
+    return min;
+}
+```
