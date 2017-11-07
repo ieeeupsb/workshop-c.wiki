@@ -27,7 +27,7 @@ There are two possible ways:
 * ...
 
 ## Compilers
-Probably the best well-known C compilers are GCC and CLang, however, there are much more.
+Probably the most well-known C compilers are GCC and CLang, however, there are much more.
 
 Below you can find instructions to install GCC on Windows and some Linux distros. MacOS seems to have CLang installed.
 
