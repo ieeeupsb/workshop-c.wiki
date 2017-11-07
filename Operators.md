@@ -115,6 +115,8 @@ How many seconds? 112666
 1 days, 7 hours, 17 minutes and 46 seconds
 ```
 4. Write a program that calculates the roots of a second-degree polynomial.
+
+💡 So far you are including _stdio.h_ on your programs. To solve this exercise you need to calculate the square root of a number. Check the _[math.h](http://www.cplusplus.com/reference/cmath/)_ library and particularly the _[sqrt()](http://www.cplusplus.com/reference/cmath/sqrt/)_ function. As a developer you need to view documentation all the time.
 ```
 Enter the second degree polynomial coefficients (a*x^2 + b*x + c).
 
