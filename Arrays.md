@@ -126,3 +126,19 @@ float min(float grades[], unsigned int n)
     return min;
 }
 ```
+
+# Declare an array
+Declare an array is similar to an array. You tell the elements data type, provide a name and specify the array size. 
+`data_type array_name[size];`
+The array size needs to a defined value at compiling time. Therefore, you can't use a variable to determine the array size. 
+```C
+#include <stdio.h>
+int main()
+{
+    unsigned int a;
+    scanf("%u", &a);
+    int array[a]; // illegal
+}
+```
+Moreover, array size is constant through the program lifetime. You would need to use dynamic memory to resize the array.
+# Access elements
