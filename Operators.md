@@ -111,7 +111,31 @@ Temperatura in Fahrenheit is ...
 ```
 3. Write a program that reads an amount of time, in seconds, and displays the equivalent in days, hours, minutes and seconds.
 ```
-How many seconds? x
+How many seconds? 112666
+1 days, 7 hours, 17 minutes and 46 seconds
+```
+4. Write a program that calculates the roots of a second-degree polynomial.
+```
+Enter the second degree polynomial coefficients (a*x^2 + b*x + c).
 
-x days, y hours, x minutes and z seconds
+a ? 1
+b ? 0
+c ? -4
+x = 2.000000  v  x = -2.000000
+```
+```
+Enter the second degree polynomial coeficients (a*x^2 + b*x + c).
+
+a ? 5
+b ? 1
+c ? 1
+No real roots!
+```
+```
+Enter the second degree polynomial coeficients (a*x^2 + b*x + c).
+
+a ? 1
+b ? 0
+c ? 0
+x = -0.000000
 ```
