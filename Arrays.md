@@ -147,7 +147,7 @@ When you declare an array, a contiguous block of memory is reserved for the arra
 int a[10];
 ```
 If the first element (a[0]) address is 0, the second element (a[1]) is located at adress 4. This is how indexs let's you access the array elements. The address of the N element is calculated `&a[0] + (N * 4)`.
-
+![](https://i.imgur.com/z7idyuz.png)
 # Access elements
 The elements on an array are indexed. The first element has index 0, the second has index 1, ... the last element has index n-1, where n is the array size. To access some element on the array, you type the array name followed by rectangular brackets with a index inside.
 ```
