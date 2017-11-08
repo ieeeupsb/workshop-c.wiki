@@ -34,13 +34,9 @@
 8. [Functions](https://github.com/ieeeupsb/workshop-c/wiki/Functions)
 9. Arrays
 10. Strings
-11. Functions
-   * A bit more about memory organization (Stack)
-   * What are functions?
-   * Why functions matter?
-12. Files
-13. Pointers
-14. Dynamic memory
+11. ~Pointers~
+12. ~Files~
+13. ~Dynamic memory~
 
 
 
