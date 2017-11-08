@@ -1,6 +1,6 @@
 C was developed by Dennis Ritchie between 1969 and 1973. **It's an imperative programming language**, which means it uses statements to change the programs state. **It's also a procedural programming language** because the program is built from one or more procedures (functions).
  
-The **C language** is very flexible and it has many applications. **It's a step up from assembly language**, hence it is practically a human translation of machine code. **Therefore, it's a very powerful language and gives programmers maximum control and efficiency**, with a wide range of applications such as apps/games development, embedded hardware programming, operating systems, etc. 
+The **C language** is very flexible and it has many applications. **It's a step up from assembly language**, which it is practically a human translation of machine code. **Therefore, it's a very powerful language and gives programmers maximum control and efficiency**. It has a wide range of applications such as apps/games development, embedded hardware programming, operating systems, etc. 
 
 **Another big advantage of using C language** instead of assembly code **is portability** (assembly language is specific to a particular computer architecture).
 
