@@ -186,11 +186,17 @@ Insert a number ? 20
 
 # Exercises
 1. Write a program that reads a number and displays the sum of its digits. For example, for the number 123 the program should display 6 (1+2+3).
+```C
+Insert a number ? 1234500
+Sum of digits: 15
+```
+
 2. Write a program that asks a number and prints its factors. Consider the simplest way to calculate the factors. Start with numbers higher than 1 until numbers less than the inserted number.
 ```
 Number ? 25830
 Factors : 2 3 3 5 7 41
 ```
+
 3. Write a program that calculates the average grade of students in a class. The program must ask the number of students and then request each grade.
 ```
 Number of students ? 5
