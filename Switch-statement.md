@@ -73,23 +73,21 @@ Multiplicaiton
 ```
 
 # Exercise 
-1. Make a program that simulates a basic calculator to perform addition, subtraction, [negation/additive inverse](https://en.wikipedia.org/wiki/Additive_inverse), multiplication and division. Consider that operands are always integers.
-
-Note ⚠️ : If the denominator for the division is zero, show an error. If you attempt to do such operation the program will crash!
-
+1. Make a program that simulates a basic calculator to perform addition, subtraction, multiplication and division. Consider might not be integers.
+You should handle division by zero and show a proper message like below.
 ```
-Operation (+,-,/,*) ? -
-(S)ubtraction or (N)egation ? N
-Operand ? 10
-Result: -10
+Operation ( + , - , * , / ) ? +
+First Operand ? 5
+Second Operand ? 6
+Result: 11.000000
 
-Operation (+,-,/,*) ? +
-First operand ? 1
-Second operand ? 2
-Result : 3
-
-Operation (+,-,/,*) ? /
-First operand ? 5
-Second operand ? 0
+Operation ( + , - , * , / ) ? /
+First Operand ? 5
+Second Operand ? 0
 Undefined, division by zero!
+
+Operation ( + , - , * , / ) ? !
+First Operand ? 6
+Second Operand ? 666
+Invalid operator!
 ```
