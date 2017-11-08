@@ -122,14 +122,14 @@ Insert a number? 50
 | Severely obese | >= 35 |
 
 ```
-Weigth? 
-Heigth? 
+Height ? 1.75
+Weight ? 72
 
-Severely obese
+Normal
 ```
-4. Write a program that calculates the roots of a second-degree polynomial.
+3. Write a program that calculates the roots of a second-degree polynomial.
 
-💡 So far you are including _stdio.h_ on your programs. To solve this exercise you need to calculate the square root of a number. Check the _[math.h](http://www.cplusplus.com/reference/cmath/)_ library and particularly the _[sqrt()](http://www.cplusplus.com/reference/cmath/sqrt/)_ function. As a developer you need to view documentation all the time.
+💡 So far you are including _stdio.h_ on your programs to use _printf()_ and _scanf()_. To solve this exercise you need to calculate the square root of a number. You could implement your own algorithm, but there's a match library that has a function to calculate the square root of a number. Check the _[math.h](http://www.cplusplus.com/reference/cmath/)_ library and particularly the _[sqrt()](http://www.cplusplus.com/reference/cmath/sqrt/)_ function. As a developer you need to see documentation all the time.
 ```
 Enter the second degree polynomial coefficients (a*x^2 + b*x + c).
 
