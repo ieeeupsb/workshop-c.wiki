@@ -128,7 +128,7 @@ float min(float grades[], unsigned int n)
 ```
 
 # Declare an array
-Declare an array is similar to an array. You tell the elements data type, provide a name and specify the array size. 
+Declaring an array is similar to declare a variable. You tell the elements data type, provide a name and specify the array size. 
 `data_type array_name[size];`
 The array size needs to a defined value at compiling time. Therefore, you can't use a variable to determine the array size. 
 ```C
