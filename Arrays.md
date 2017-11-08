@@ -219,3 +219,27 @@ int main()
 }
 ```
 
+# Exercises
+
+1. Write a program that fills two arrays of some pre-defined size (at your choice) with user input, adds the two arrays and outputs the new array elements.
+
+This problem has three common tasks. Fill an array, add two arrays and display an array. Therefore, you should write at least three functions to solve the problem.
+```
+First array
+Element 0 ? 5
+Element 1 ? 5
+Element 2 ? 5
+Element 3 ? 5
+Element 4 ? 5
+
+Second array
+Element 0 ? 1
+Element 1 ? 2
+Element 2 ? 3
+Element 3 ? 4
+Element 4 ? 5
+
+Sum : { 6  7  8  9  10 }
+```
+
+
