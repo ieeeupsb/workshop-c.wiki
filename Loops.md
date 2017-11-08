@@ -200,10 +200,10 @@ Factors : 2 3 3 5 7 41
 3. Write a program that calculates the average grade of students in a class. The program must ask the number of students and then request each grade.
 ```
 Number of students ? 5
+Grade ? 17
+Grade ? 15
+Grade ? 6
+Grade ? 6
 Grade ? 10
-Grade ? 10
-Grade ? 10
-Grade ? 10
-Grade ? 10
-Average grade is 10
+Average grade is 10.800000
 ```
