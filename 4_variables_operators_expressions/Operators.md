@@ -1,38 +1,47 @@
+# Operators
+
 Now that you know what a variable is and how to assign values, let's talk about operators.
 
-An operator is just a symbol that operates on values and/or variables. Those operations can be arithmetic, logical, assignment (assign a value to some variable), etc.
+An operator is just a symbol that operates on constant values and/or variables. Those operations can be arithmetic, logical, assignment (assign a value to some variable), etc.
+
 ```C
 int a = 1, b = 4, c = 0;
 int sum = a + b + c;
 ```
-On the example above, I declare three variables and assign some value. Notice that to assign a value to a variable, you are already using an operator, `=`. Then I declare the variable `sum` and I assign an arithmetic expression, `a+b+c`. Let's see what is actually happening, step by step.
 
-* When the `=` operator is detected, what is on the right-side is seen as an expression that must be evaluated. Instead of `sum = a + b + c`, let's see it as `sum = expression1`. We don't know what _expression1_ is, we must evaluate it. 
-* So, let's take a look to that _expression1_ which happens to be `a+b+c`. We detect a variable, `a`, followed by an operator, `+`. The operator `+`, just like the assign operator (=), is binary, hence it expects two operands. So let's say we have `a + expression2`. We don't know yet what that _expression2_ is, we need to evaluate it.
+In the example above, three variables are declared and initialized to some value. Notice that to assign a value to a variable, you are already using an operator, the `=`. Then, the variable `sum` is declared and an arithmetic expression is assigned, `a+b+c`. Let's see what is actually happening, step by step.
+
+* When the `=` operator is detected, what is on the right-side is seen as an expression that must be evaluated. Instead of `sum = a + b + c`, let's see it as `sum = expression1`. We don't know what _expression1_ is, we must evaluate it.
+* So, let's look inside _expression1_ and we get `a+b+c`. We detect a variable, `a`, followed by an operator, `+`. The operator `+`, just like the assign operator (=), is binary, hence it expects two operands. So let's say we have `a + expression2`. We don't know yet what that _expression2_ is, we need to evaluate it.
 * _expression2_ is `b + c`. Another `+` operator is detected after the variable `b`, so what's on the right side needs to be evaluated. We now have `b + expression3`.
 * The _expression3_ is easy to evaluate because it's just the variable `c`, so we only need to load it's value. 
 
 Once we reach `c` there are no further operators or expressions to be evaluated, so we start going backwards.
+
 * Now that we know what _expression3_ is, we can evaluate `b + expression3 -> b + c -> 4 + 0`. Now let's step back again.
 * _expression2_ is `b+c` which we evaluated above. So now we can evaluate `a + expression2`. That's just `1 + 4 = 5`. We can go backwards again.
 * The first expression we found, after the assignment operator, was _expression1_. That expression was `a+b+c` or `a + expression_2`, that we just evaluated above to the value 5. So, finally we can assign the value of `a+b+c` to the variable `sum`.
 Remember that the assignment operator, `=`, well.. it's an operator. So, is the expression `sum = a+b+c` evaluated to some value? YES! It's evaluated to the same value you assign to the variable `sum`. So, you are allowed to do stuff like this:
+
 ```C
 #include "stdio.h"
 
 int main()
 {
     int a = 1, b = 4, c = 0, sum1, sum2;
-    sum2 = (sum1 = a+b+c);
+    sum2 = (sum1 = a+b+c); // sum2 is initialized to the same value as sum1
     printf("Sum 2 = %d\nSum 1 = %d", sum2, sum1);
 }
 ```
 
-# Unary vs Binary operators
-I used a sweard-word above, _binary operators_! There's not much to say about this, just be aware that unary operators expect a single operand. Binary operators expect two operands, as we saw with the assignment operator `=` and addition `+` operator. 
+## Unary vs Binary operators
 
-# Arithmetic operators
+_binary operators_, what a terrific word! There's not much to say about this, just be aware that **unary operators expect a single operand**. **Binary operators expect two operands**, as we saw with the assignment operator `=` and addition `+` operator. This is common terminalogy on several languages.
+
+## Arithmetic operators
+
 These operators are used to perform basic math operations.
+
 * `+`
     * Addition (binary) : sums two numbers.
     * Unary plus (unary) : It performs a conversion. If you are curious, see this thread. https://stackoverflow.com/a/3903114
@@ -43,33 +52,32 @@ These operators are used to perform basic math operations.
 * `/` : Division
 * `%` : Reminder after division
 
-Note: **The result of an arithmetic expression depends on the operands data types.** For example, if you add two integer numbers, the result is an integer number. If you sum two operands of mixed data types, like a integer and a double, the compiler will cast the operands till they all have the same data type. On this case, it doesn't make sense to convert the double operand to integer, that would lead to lost of the decimal part. Instead, it will convert the integer to double and then add the operands.
+Note: **The result of an arithmetic expression depends on the operands data types.** For example, if you add two integer numbers, the result is an integer number. If you sum two operands of mixed data types, like a integer and a double, the compiler will cast the operands till they all have the same data type. In this case, it doesn't make sense to convert the double operand to integer, that would lead to lost of the decimal part. Instead, it will convert the integer to double and then add the operands.
+
 ```C
 #include "stdio.h"
 
 int main()
 {
-    float a = 5/2;
-    float b = 5.0/2;
-    float c = (float) 5/2;
-    int d = 5.0/2;
-    
-    printf("%f\n%f\n%f\n%d", a, b, c, d);
-    // OUTPUT
-    //2.000000
-    //2.500000
-    //2.500000 using a typecast
-    //2
+    float a = 5/2;              // 2.0000
+    float b = 5.0/2;            // 2.5000
+    float c = (float) 5/2;      // 2.5000
+    float d = (float) (5/2);    // 2
+    int e = 5.0/2;              // 2.0000
 }
 ```
+
 As you see, on the first line we divided two integer numbers and the result is a integer, despite the fact the variable `a` is `float`. For that reason, the result is 2.0 instead of 2.5. 
 
 For the variable `b` we set one of the operands as double (writing 5.0 is interpreted as double data type). The other operand is a integer, but the compiler is smart enough and will convert it to double before the operation. Of course, you could also use `5/2.0`.
 
-Another way to achieve the correct result is to use type casts, at least on one operand. On the example, `(float) 5`, the integer 5 is converted to float, which forces the second operand of the division to be converted to float as well.
+Another way to achieve the correct result is to use type casts, at least on one operand. On the example, `(float) 5`, the integer 5 is converted to float, which forces the second operand of the division to be converted to float as well. A simlar example is shown for variable `d`. However, a precedance is introduced and the typecast is only applied after integer division of 5 by 2.
 
-# Relational operators
-Relational operators check the relation between two operands. These operators introduce the notion of **true** and **false**, known as boolean in other languages. C doesn't actually offers a data type to for true/false notion. Instead, it uses numbers. In relations, a 0 means false and any other value means true.
+The last example represents a case where a floating number is assigned to a integer type variable. The decimal part is lost because is truncated (it's not rounded).
+
+## Relational operators
+
+Relational operators check the relation between two operands. These operators introduce the notion of **true** and **false**, known as boolean in other languages. C doesn't actually offers a data type to for true/false notion (until C99). Instead, it uses numbers. **In relations, a `0` means false and any other value means true.** This is important to keep in mind!
 
 However, an expression with one relational operator will either evaluate to zero (false) or one (true).
 
