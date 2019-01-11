@@ -2,7 +2,7 @@
 
 The constants refer to **fixed values** that the program **cannot alter** during its execution. These same fixed values are also called **literals**.
 
-Constants (keyword `const`) can be any basic data types like *constant integer* (`const int`), *constant floating* (`const float`), *constant character* (`const char`), and so on. It is also possible for enumaations do be constant as well.
+Constants (keyword `const`) can be any basic data types like *constant integer* (`const int`), *constant floating* (`const float`), *constant character* (`const char`), and so on. It is also possible for enumarations do be constant as well.
 
 Overall, the **constants** are treated pretty much like regular variables, the only difference being their values cannot be modified after their initialization and definition.
 
