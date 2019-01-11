@@ -2,7 +2,7 @@
 
 A **variable is a human readable way to represent a block of memory**. If you recall from previous section, the smallest block of memory is one byte. However, there are larger blocks allowing to store more data. In C, these blocks of memory consists of one or more contiguous bytes, typically 1, 2, 4 and 8 bytes. Other higher level languages might provide support for even larger blocks of memory.
 
-Variables have a name, a specific type of data, and correspond to some block of memory in RAM. The type of data specifies how the data should be interpreted. A integer number, a decimal number, text, or others. 
+Variables have a name, a specific type of data associated, and point to some block of memory in RAM. The type of data specifies how the data should be interpreted and how much space is needed. A integer number, a decimal number, text, or others.
 
 ## Naming rules
 
@@ -63,22 +63,6 @@ void foo() {
     
 }
 ```
-
-### Booleans
-
-On the original C standard there's no support for booleans types. A boolean has two possible values. It either is `true` or is `false`. Starting with C99, a library was introduced which enables the boolean type.
-
-```C
-#include <stdbool.h>
-
-int main() {
-  bool a = true;
-
-  return 0;
-}
-```
-
-Until C99, or even today when developing software for architectures with out of date compilers, it was possible to kind of create a boolean data type. It's very simple. Later on we will see how it works.
 
 ## Declaring/Initializing variables
 
