@@ -57,8 +57,7 @@ Note: **The result of an arithmetic expression depends on the operands data type
 ```C
 #include "stdio.h"
 
-int main()
-{
+int main() {
     float a = 5/2;              // 2.0000
     float b = 5.0/2;            // 2.5000
     float c = (float) 5/2;      // 2.5000
