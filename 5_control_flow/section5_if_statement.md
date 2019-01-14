@@ -10,7 +10,7 @@ if(expression) {
 }
 ```
 
-This is the most basic version of the `if` statement. How does it work? The *expression*  between paranthesis is evaluated as a numeric value. If it evaluates to zero, it has a falsy meaning, thus the statements between curly brackets, {...}, are not executed. Otherwise, if the expression evaluates to a value different from zero, which is a thruthy value, the statements inside the `if` block are executed.
+This is the most basic version of the `if` statement. How does it work? The _expression_ between paranthesis is evaluated as a numeric value. If it evaluates to zero, it has a falsy meaning, thus the statements between curly brackets, `{...}`, are not executed. Otherwise, if the expression evaluates to a value different from zero, which is a thruthy value, the statements inside the `if` block are executed.
 
 Because the expression is evaluated as a numeric value, in many scenarios we can make shorter but still clean code. The following two `if` statements are equivalent, but the first is shorter. This is useful for more compact and clean expressions, but should be used carefuly, otherwise your code might become unreadable.
 
@@ -71,7 +71,7 @@ else {
 
 Both examples illustrate examples where either the `if` block or the `else` block consist of a single statement, thus the curly brackets can be removed.
 
-However, this is sometimes the reason for not very easy to detect bugs, more specifically when using nested `if` statements, that results in ambiguity.
+However, this is sometimes the reason for not very easy to detect bugs, more specifically when using nested `if` statements, which results in ambiguity.
 
 ```C
 if(n > 0)
