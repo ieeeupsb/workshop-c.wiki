@@ -53,11 +53,11 @@ int add_numbers(int a, int b) { /* function definition. This DEFINES the functio
 
 Let's analyze the code.
 
-#### Function prototype/declaration
+### Function prototype/declaration
 
 After the `#include` statement, we declare a function called `add_numbers` that returns an integer value and has two parameters, `a` and `b`, both of type `int`, forming the parameters list. This is the function prototype or the function declaration. We say *Hey, this is a function called `add`, it produces a result of type `int` and expects two arguments of type `int`*. Notice we don't have a function body, yet. This is a pure declaration in advance.
 
-#### Function definition
+### Function definition
 
 The function definition syntax consists of the function prototype followed by the function body, inside curly brackets. The function body is just a set of statements that compute something. 
 
@@ -92,21 +92,28 @@ void printError() {
 ```C
 void printError() {
     printf("Something went wrong!");
-}
 ```
 
 The difference between both examples is that the second one omits the `return` statement, which is optional within `void` functions.
 
 ## Function call
+
 The general syntax to call a function is
+
 ```
 function_Name(argument1, argument2, ...);
 function_Name2(); // this function doesn't have a parameter list on definition
 ```
-If you want to save the function return, you can assign to a variable as follows (as long data types match):
+
+If you want to save the function return value, you can assign to a variable as follows (as long data types match):
+
 ```
 variable = function_Name(argument1, argument2, ...);
+
 ```
+
+It's worth mentioning that even if the function returns values, it can be ignored, it's not mandatory to store the result in a variable.
+
 It's pretty simple. You just type the function name followed by `()`. Inside the parentheses you pass the arguments, if required by the function definition.
-* **Parameters** are the variables on the function definition
-* **Arguments** are the actual value/variable passed to the function
+- **Parameters** are the variables on the function definition
+- **Arguments** are the actual value/variable passed to the function
