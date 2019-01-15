@@ -28,11 +28,11 @@ Below is a list of examples of IDE's and Code editors for C:
 
 ### Code editors
 
+- Vim (no GUI)
 - Visual Studio Code
 - Atom
 - Sublime Text
 - Notepad++
-- Vim (no GUI)
 - Nano (no GUI)
 - ...
 
@@ -42,39 +42,6 @@ Probably the most well-known C compilers are GCC and CLang, however, there are m
 
 Below you can find instructions to install GCC on Windows and some Linux distros. MacOS seems to have CLang installed.
 
-### Setup MinGW for Windows
-
-1. Download the installer [here](https://sourceforge.net/projects/mingw/?source=typ_redirect)
-2. Run the installer
-3. On the first step look at the installation directory. You can customize it but you will need to remember it later on. Click **Continue**
-![](https://i.imgur.com/vlVZxYr.png)
-4. The download and installation process will start
-5. Then you will see **MinGW Installation Manager** window. On the left side panel, browse through **All Packages** > **MinGW** > **MinGW Base System** > **MinGW Compiler Suite**. Next, on the right side panel check all the boxes with the description **The GNU C Compiler**. Finally, on the top bar, click **Installation** and **Apply**. Wait until it completes.
-![](https://i.imgur.com/fS4KAHy.png)
-![](https://i.imgur.com/XcsGmt7.png)
-6. Now you need to configure environment variables. This is optional, but it makes easier to compile programs. You can specify the compiler directory everytime you compile code, which by default is `C:\MinGW\bin\gcc.exe`. However, after this process, you can run the compiler by simply typing `gcc` on the console. To edit Windows environment variables, go to **System** > **Advanced System Settings** > **Environment Variables**. A new window will pop up. On the first box, user variables, double-click on **Path** variable. Next, add a new entry with MinGW installation directory including the bin folder. If you used the default location, the path is **C:\MinGW\bin**. Close all the windows clicking **OK**.
-![](https://i.imgur.com/d6V6mln.png)
-7. Let's test if the configuration was successful. Open the command prompt and type `gcc --version`. You should get an output like below. 
-![](https://i.imgur.com/2sC5KYq.png)
-
-### Setup GCC on Linux
-
-Most linux distros have the GCC installed and ready to be used. A simple way to verify this is to open the terminal and type `gcc --version`. If you get some output then you are ready to develop C programs.
-
-To install GCC, that depends on your distro. Below you find the instruction for Fedora and Ubuntu. If you have another distro, Google is your friend 😄
-
-##### Ubuntu
-
-```
-sudo apt-get update
-sudo apt-get install gcc
-```
-
-##### Fedora
-
-```
-sudo yum install gcc
-```
-
-### MacOS
-MacOS seems to have CLang installed by default. To verify, open the terminal and type `clang --version`. If the command is not recognized, follow these [instructions](http://omaimac.blogspot.pt/2013/09/how-to-install-clang-for-mac-os-x.html).
+1. [Setup on linux](section2_setup_linux.md)
+2. [Setup on windows](section2_setup_windows.md)
+3. [Setup on MacOS](section2_setup_macos.md)
