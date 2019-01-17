@@ -42,6 +42,6 @@ Probably the most well-known C compilers are GCC and CLang, however, there are m
 
 Below you can find instructions to install GCC on Windows and some Linux distros. MacOS seems to have CLang installed.
 
-1. [Setup on linux](section2_setup_linux.md)
-2. [Setup on windows](section2_setup_windows.md)
-3. [Setup on MacOS](section2_setup_macos.md)
+1. [Setup on linux](section2_setup_linux)
+2. [Setup on windows](section2_setup_windows)
+3. [Setup on MacOS](section2_setup_macos)
