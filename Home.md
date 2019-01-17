@@ -1,42 +1,6 @@
 # Welcome to the IEEE UP SB C Workshop for begginers
 
 ## Structure
-1. [Why learn C?](https://github.com/ieeeupsb/workshop-c/wiki/Why-learn-C%3F)
-2. Programming in C
-   * [The stages to develop a program in C](https://github.com/ieeeupsb/workshop-c/wiki/Programming-in-C#the-stages-to-develop-a-program-in-c)
-   * [What do you need?](https://github.com/ieeeupsb/workshop-c/wiki/Programming-in-C#what-do-you-need-to-develop-a-program-in-c) 
-3. [Hello world](section3_intro)
-   * [Hello world example explained](section3_hello_world)
-   * [Syntax overview](section3_syntax)
-   * [C language standards](section3_c_standard)
-4. [Variables and Constants](https://github.com/ieeeupsb/workshop-c/wiki/Variables)
-   * [Computer memory organization](https://github.com/ieeeupsb/workshop-c/wiki/Variables#computer-memory-organization)
-   * [What is a variable?](https://github.com/ieeeupsb/workshop-c/wiki/Variables#what-is-a-variable)
-   * [Primitive Data types](https://github.com/ieeeupsb/workshop-c/wiki/Variables#primitive-data-types)
-   * [Declaring and Initializing variables](https://github.com/ieeeupsb/workshop-c/wiki/Variables#declaringinitializing-variables)
-   * **Constants and literals!!**
-5. Input/Output
-   * [Print](https://github.com/ieeeupsb/workshop-c/wiki/Input---Output#printf)
-   * [Scanf](https://github.com/ieeeupsb/workshop-c/wiki/Input---Output#scanf)
-6. [Operators](https://github.com/ieeeupsb/workshop-c/wiki/Operators)
-   * [Arithmetic operators](https://github.com/ieeeupsb/workshop-c/wiki/Operators#arithmetic-operators)
-   * **Increment/Decrement operators**
-   * [Relational operators](https://github.com/ieeeupsb/workshop-c/wiki/Operators#relational-operators)
-   * [Logic operators](https://github.com/ieeeupsb/workshop-c/wiki/Operators#logical-operators)
-7. Control flow
-   * [if statement](https://github.com/ieeeupsb/workshop-c/wiki/If-statement)
-   * [switch statement](https://github.com/ieeeupsb/workshop-c/wiki/Switch-statement)
-   * **Ternary operator**
-   * [Loops](https://github.com/ieeeupsb/workshop-c/wiki/Loops)
-      * [for](https://github.com/ieeeupsb/workshop-c/wiki/Loops#for)
-      * [while](https://github.com/ieeeupsb/workshop-c/wiki/Loops#while)
-      * [do ... while](https://github.com/ieeeupsb/workshop-c/wiki/Loops#do--while)
-8. [Functions](https://github.com/ieeeupsb/workshop-c/wiki/Functions)
-9. [Arrays](https://github.com/ieeeupsb/workshop-c/wiki/Arrays)
-10. Strings
-11. ~Pointers~
-12. ~Files~
-13. ~Dynamic memory~
 
-
-
+1. [Why learn C?](section1_why_learn_c)
+2. [Introduction to C development](section2_intro)
