@@ -76,3 +76,11 @@ Remember that these are bitwise operators:
  * & - bitwise and
  * | - bitwise or
  * ^ - bitwise xor (exclusive or)
+
+```
+N? 5 
+K? 4
+Max a & b: 2
+Max a | b: 3
+Max a ^ b: 3
+```
