@@ -61,9 +61,22 @@ x = -0.000000
 
 ## Loops
 
-1. Write a program that given a number prints out the sum of all its digits.
+1. Write a program that reads a number and presents you the sum of its digits.
 
+```
+Number ? 75
+The digits sum of 75 is 12.
+```
 
+```
+Number ? 9
+The digits sum of 9 is 9.
+```
+
+```
+Number ? 205
+The digits sum of 205 is 7.
+```
 
 ## Combining previous knowledge
 
