@@ -5,7 +5,7 @@ So far we have written instructions that are run sequentially. In many programmi
 In this section the mechanisms in C that allow control flow are covered.
 
 1. [The `if..else if...else` statement](section5_if_statement)
-2. [The `switch` statement](#)
+2. [The `switch` statement](section5_switch)
 3. [The `for` loop](section5_loops#for)
 4. [The `while` loop](section5_loops#while)
 5. [The `do...while` loop](section5_loops#do--while)
