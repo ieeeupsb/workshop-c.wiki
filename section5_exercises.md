@@ -71,3 +71,8 @@ x = -0.000000
     * the maximum value of A & B which is less than K
     * the maximum value of A | B which is less than K
     * the maximum value of A ^ B which is less than K
+
+Remember that these are bitwise operators:
+ * & - bitwise and
+ * | - bitwise or
+ * ^ - bitwise xor (exclusive or)
