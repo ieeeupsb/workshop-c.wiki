@@ -78,6 +78,29 @@ Number ? 205
 The digits sum of 205 is 7.
 ```
 
+2. Write a program to determine the prime factors of a number.
+
+```
+Number? 10
+Factors: 2 5 
+```
+
+```
+Number? 15
+Factors: 3 5 
+```
+
+```
+Number? 36
+Factors: 2 2 3 3 
+```
+
+```
+Number? 124
+Factors: 2 2 31 
+```
+
+
 ## Combining previous knowledge
 
 1. Write a program that reads out two integer values, let's call them N and K. Given a set of integers from [1, N], and considering 2 integers of this set, let's call them A and B, where A < B, find:
