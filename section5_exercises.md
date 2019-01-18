@@ -62,3 +62,12 @@ x = -0.000000
 ## Loops
 
 1. Write a program that given a number prints out the sum of all its digits.
+
+
+
+## Combining previous knowledge
+
+1. Write a program that reads out two integer values, let's call them N and K. Given a set of integers from [1, N], and considering 2 integers of this set, let's call them A and B, where A < B, find:
+    * the maximum value of A & B which is less than K
+    * the maximum value of A | B which is less than K
+    * the maximum value of A ^ B which is less than K
