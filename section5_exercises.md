@@ -8,12 +8,12 @@
 Number? 2
 2 is even.
 ```
-
+or
 ```
 Number? 3
 3 is odd.
 ```
 
-Tip: For PI constant value, you can declare a variable and assign `3.1415926` (the result doesn't need to be very precise, so this is good enough). 
+Tip: Remember the modulo operator! 
 
 ## Loops
