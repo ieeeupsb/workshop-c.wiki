@@ -16,4 +16,8 @@ Number? 3
 
 Tip: Remember the modulo operator! 
 
+2. Now let's write something with some more cases. 
+
+Tip: You can use the 'if' keyword and combine it with 'else' to get an 'else if' statement. You can also consider using a 'switch...case' statement.
+
 ## Loops
