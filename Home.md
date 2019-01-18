@@ -8,7 +8,7 @@
 4. [Introduction to variables and operators](section4_intro)
 	- [Exercises](section4_exercises)
 5. [Control flow](section5_intro)
-	- [Exercises](section5_execises)
+	- [Exercises](section5_exercises)
 6. [Functions](section6_intro)
 	- [Exercises](section6_exercises)
 7. [Introduction to pointers](section7_intro)
