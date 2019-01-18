@@ -100,10 +100,10 @@ Number? 124
 Factors: 2 2 31 
 ```
 
+3. Write a program that
 
-## Combining previous knowledge
 
-1. Write a program that reads out two integer values, let's call them N and K. Given a set of integers from [1, N], and considering 2 integers of this set, let's call them A and B, where A < B, find:
+4. Write a program that reads out two integer values, let's call them N and K. Given a set of integers from [1, N], and considering 2 integers of this set, let's call them A and B, where A < B, find:
     * the maximum value of A & B which is less than K
     * the maximum value of A | B which is less than K
     * the maximum value of A ^ B which is less than K
