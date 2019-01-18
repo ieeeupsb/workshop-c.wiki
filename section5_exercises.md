@@ -1,6 +1,6 @@
 # Exercises
 
-## The 'if' statement
+## The 'if' and 'else' statements
 
 1. Write a program that asks for a number and determines if it is even or odd. 
 
