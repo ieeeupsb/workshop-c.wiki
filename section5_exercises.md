@@ -1,47 +1,64 @@
 # Exercises
 
-## The 'if' and 'else' statements
+## The 'if' statements
 
-1. Write a program that asks for a number and determines if it is even or odd. 
-Tip: Remember the modulo operator! 
-
-```
-Number? 2
-2 is even.
-```
-or
-```
-Number? 3
-3 is odd.
-```
-
-
-2. Now let's write something with some more cases. Let us write a program to calculate the Index Body Mass (IBM) of an individual. Knowing that IBM = WEIGHT/HEIGHT² , write a program that asks for both the weight (in kg) and height (in m) of an individual and according to the IBM of that individual prints out the the category of that individual as such:
-     * If the IBM is less than 16, the individual is "Severely underweight"
-     * If the IBM is greater than or equal to 16 and less than 18.5 the individual is "Underweight" 
-     * If the IBM is greater than or equal to 18.5 and less than 25 the individual is "Normal" 
-     * If the IBM is greater than or equal to 25 and less than 30 the individual is "Overweight"
-     * If the IBM is greater than or equal to 30 and less than 35 the individual is "Moderately obese"
-     * If the IBM is greater than or equal to 35 the individual is "Severely obese"
- 
-Tip: You can use the 'if' keyword and combine it with 'else' to get an 'else if' statement.
+1. Write a program that reads a number and tells if it's odd or even.
 
 ```
-Height? 1.80
-Weight? 80
-Underweight
+Insert a number? 50
+50 is even.
 ```
 
-3. Now let's work with some basic mathematics. Given a second degree polynomial of the type a*x^2 + b*x + c , let us discover the real roots. Remember that the discriminant of the second degree polynomial is given by DISCRIMINANT = b² - 4*a*c 
+2. Write a program that asks the weight (Kg) and height (m) of a individual. Then calculate the Body Mass Index (BMI) and print the category according with the table below.
 
-   Also, remember that:
-      * If the discriminant is 0, than there is only one root x, given by x = -b/(2*a)
-      * If the discriminant is greater than 0 there are two roots, x1 and x2, given by x1 = (-b+discriminant)/(2*a) and x2 = (-b-discriminant)/(2*a)
-      * If the discriminant is less than 0 there are no real roots.
+**IBM = weight (kg) / heigth^2 (m)**
 
+| Category | BMI (kg/m^2) |
+| -------- | --- |
+| Severely underweight | [0,16) |
+| Underweight | [16,18.5) |
+| Normal | [18.5,25) |
+| Overweight | [25,30) |
+| Moderately obese | [30,35) | 
+| Severely obese | >= 35 |
 
+```
+Height ? 1.75
+Weight ? 72
+
+Normal
+```
+
+3. Write a program that calculates the roots of a second-degree polynomial.
+
+💡 So far you are including _stdio.h_ on your programs to use _printf()_ and _scanf()_. To solve this exercise you need to calculate the square root of a number. You could implement your own algorithm, but there's a match library that has a function to calculate the square root of a number. Check the _[math.h](http://www.cplusplus.com/reference/cmath/)_ library and particularly the _[sqrt()](http://www.cplusplus.com/reference/cmath/sqrt/)_ function. As a developer you need to see documentation all the time.
+
+```
+Enter the second degree polynomial coefficients (a*x^2 + b*x + c).
+
+a ? 1
+b ? 0
+c ? -4
+x = 2.000000  v  x = -2.000000
+```
+```
+Enter the second degree polynomial coeficients (a*x^2 + b*x + c).
+
+a ? 5
+b ? 1
+c ? 1
+No real roots!
+```
+
+```
+Enter the second degree polynomial coeficients (a*x^2 + b*x + c).
+
+a ? 1
+b ? 0
+c ? 0
+x = -0.000000
+```
 
 ## Loops
 
 1. Write a program that given a number prints out the sum of all its digits.
-
