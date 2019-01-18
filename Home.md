@@ -1,4 +1,4 @@
-# Welcome to the IEEE UP SB C Workshop for begginers
+# Welcome to the IEEE UP SB C Workshop for beginners
 
 ## Structure
 
@@ -12,4 +12,6 @@
 6. [Functions](section6_intro)
 	- [Exercises](section6_exercises)
 7. [Introduction to pointers](section7_intro)
-8. [Arrays](section8_into)
+	- [Exercises](section7_exercises)
+8. [Arrays](section8_intro)
+	- [Exercises](section8_exercises)
