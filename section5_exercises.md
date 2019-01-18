@@ -26,10 +26,10 @@ Tip: Remember the modulo operator!
  
 Tip: You can use the 'if' keyword and combine it with 'else' to get an 'else if' statement.
 
-3. Now let's work with some basic mathematics. Given a second degree polynomial of the type a*x^2 + b*x + c , let us discover the roots. Remember that the discriminant of the second degree polynomial is given by DISCRIMINANT = b² - 4*a*c 
+3. Now let's work with some basic mathematics. Given a second degree polynomial of the type a*x^2 + b*x + c , let us discover the real roots. Remember that the discriminant of the second degree polynomial is given by DISCRIMINANT = b² - 4*a*c 
    Also, remember that:
-      *
- 
-Tip: You can use the 'if' keyword and combine it with 'else' to get an 'else if' statement.
+      * If the discriminant is 0, than there is only one root x, given by x = -b/(2*a)
+      * If the discriminant is greater than 0 there are two roots, x1 and x2, given by x1 = (-b+discriminant)/(2*a) and x2 = (-b-discriminant)/(2*a)
+      * If the discriminant is less than 0 there are no real roots.
 
 ## Loops
