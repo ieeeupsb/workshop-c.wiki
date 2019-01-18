@@ -100,7 +100,27 @@ Number? 124
 Factors: 2 2 31 
 ```
 
-3. Write a program that
+3. Write a program that takes in a number of grades from a class of students and determines the average grade.
+
+```
+Number of students? 3
+Grade? 15
+Grade? 16
+Grade? 16
+Average grade is 15.666667
+```
+
+```
+Number of students? 5
+Grade? 15
+Grade? 10
+Grade? 13
+Grade? 14
+Grade? 18 
+Average grade is 14.000000
+```
+
+
 
 
 4. Write a program that reads out two integer values, let's call them N and K. Given a set of integers from [1, N], and considering 2 integers of this set, let's call them A and B, where A < B, find:
