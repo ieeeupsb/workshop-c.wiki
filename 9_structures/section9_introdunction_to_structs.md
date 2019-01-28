@@ -29,7 +29,7 @@ In C you can declare a structure, which is simply a list of declarations enclose
 ```C
 struct Person {
 	unsigned int age;
-	char names[50];
+	char name[50];
 	unsigned long social_id;
 };
 ```
@@ -82,6 +82,45 @@ struct {
 ```
 
 In the example, the structure declaration hasn't any tag, therefore I can refer to it. However, three variables, `p1`, `p2` and `p3` are declared, and each one has the members `x` and `y`.
+
+### Structure declaration scope
+
+Typically, when you want to define a new structure type you want that definition to be visible everywhere. In such cases, you might want to declare the structure outside any function or in a header file, which we didn't covered yet.
+
+However, you can declare structures inside functions, but it's definition is only visible inside the function where the declaration is present. This is useful for automatic structures.
+
+```C
+int main() {
+	
+	struct Person {
+		unsigned int age;
+		char name[50];
+		unsigned long social_id;
+	} Maria, Joao;
+}
+
+void foo() {
+	Person p;
+}
+```
+
+In this example, the program won't compile because the `Person` type is not known inside `foo` function. Therefore, the structure definition should be outside any function to be globally visible.
+
+```C
+struct Person {
+	unsigned int age;
+	char name[50];
+	unsigned long social_id;
+};
+
+int main() {
+	struct Person Maria, Joao;	
+}
+
+void foo() {
+	struct Person p;
+}
+```
 
 ## Constant initilization
 
@@ -164,6 +203,62 @@ The `rect` is of type `Rectangle`, which has two members: `p1` and `p2`. Both ar
 
 You can access the points individual coordinates by using the `.` operator sequentially. You take the `rect` variable and access the point `p1` or `p2`: `rect.p1`. For instance, you are accessing a structure of type `Point` which has members. As a result, `rect.p1.x`.
 
+## Structure pointers
+
+Just like any other type in C, you can have pointers for structures. 
+
+```C
+struct Point {
+	int x, y;
+};
+
+struct Point p1;
+struct Point *ptr = &p1;
+```
+
+The variable `ptr` is a pointer to `struct Point`. Recall that the `*` operator dereferentiates the data pointed by the pointer variable, thus in this case `*ptr` is, for pratical effects, a `struct Point` structure. Therefore, in order to access the members trough a pointer you can write `(*ptr).x`. The parentheses are required because the precedence of the structure member operator `.` is higher then pointer derefentiation `*`. Writing `*ptr.x` would mean you are accessing the member `x` of the structure `ptr`, and `x` is a pointer that you are deferentiating.
+
+```C
+#include <stdio.h>
+#include <stddef.h>
+
+int main() {
+	int demo = 10;
+	struct {
+		int *ptr;
+		struct {
+			char a;
+			int b;
+		} hello_darkness_my_old_friend;
+	} spaghetti = {NULL, {'A', 123}};
+
+	spaghetti.ptr = &demo;
+
+	printf("%d\n", *spaghetti.ptr);
+}
+```
+
+```
+10
+```
+
+Dereferentiating pointers to structures in order to  access members is very common. The syntax presented above is not the cleanest. Thankfully, C has an operator to make this task easier, `->`. The following statements are equivalent.
+
+```C
+struct Point *pt;
+(*pt).x;
+pt->x;
+```
+
+Both `.` and `->` are associative from left to right. Moreover, alongside these two operators, the `()` for functions and `[]` subscripting operators are at the top of precedence hierarchy. The example below is a common mistake. You might think you are incrementing the `pt` pointer, but instead you are incrementing the `x` member.
+
+```C
+++pt->x;
+++(pt->x);
+```
+
+The correct way would be: `(++pt)->x`.
+
 ## Structures and Functions
 
-
+Just like any other primitive in C, structures are passed by value in function arguments
