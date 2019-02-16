@@ -259,6 +259,67 @@ Both `.` and `->` are associative from left to right. Moreover, alongside these 
 
 The correct way would be: `(++pt)->x`.
 
+## Legal operations
+
+The following are legal operations with structures:
+- Copying and assigning as a unit
+- Taking the address with `&` operator
+- Accessing members
+
+Accessing members was covered previously. Taking the address as well. Thus, the final topic to cover is structures copies.
+
+```C
+struct Student {
+	char name[50];
+	char school[100];
+	int age;
+};
+
+struct Student S1 = {"Beatriz Pinto", "Faculdade Engenharia Universidade do Porto", 21};
+```
+
+In the example a simple structure `Student` is declared and a variable of that type is initialized.
+
+If you declare a new variable and assign S1 you are creating a copy of S1. That means that when you edit `S1` you aren't affecting the new variable. This is not new, it works exactly as for the other cases covered with primitive types, but it's worth mentioning it again, specially if you have experience in other languages where many times assignment expressions are reference copies and not value copies.
+
+```C
+struct Student S2 = S1;
+
+printf("Student 1 Name: %s\n", S1.name);
+printf("Student 2 Name: %s\n", S2.name);
+
+S1.name = "Francisco";
+
+printf("Student 1 Name: %s\n", S1.name);
+printf("Student 2 Name: %s\n", S2.name);
+```
+
 ## Structures and Functions
 
-Just like any other primitive in C, structures are passed by value in function arguments
+Just like any other primitive in C, **structures are passed by value in function arguments**. That means if you want to modify a structure inside a function passed as an argument you are forced to use pointers.
+
+In fact, **structures should almost always be passed by pointer**. If they are too big, **creating a copy of the structure for the function call might hit the performance**. Therefore, you generally see functions expecting pointers to structures and not solely structures as a unit. If you are writing a function that receives structures, through pointers, but you don't perform any modification, it's always a good practice to add the `const` qualifier.
+
+**You can also return structures declared inside a function, a copy of it is created and returned**. This means you can have functions designed for instantiation structures, which is handy. Notice that **in this case you can't deal with pointers, unless you use dynamic memory allocation**. The following example creates a structure inside the function and returns the address. You might think this is a good practice for the sake of performance. Why creating a copy when the structure already exists, right? However, don't forget that **once the function returns, all automatic data created inside of it**, arguments, and other details not relevant here, **is destroyed**! As a result, the address you returning will be pointing to junk, and there's a high chance you get a invalid memory access error.
+
+```C
+#include <stdio.h>
+
+struct Demo {
+	int a, b, c;
+};
+
+struct Demo* create_demo(int a, int b, int c) {
+	struct Demo d = {a, b, c};
+	return &d;
+}
+
+int main() {
+	struct Demo *d = create_demo(1, 245, -100);
+	printf("%d %d %d\n", d->a, d->b, d->c);
+}
+```
+
+The example above will result in a segmentation fault, the error you know and love!
+
+## Self referential structures
